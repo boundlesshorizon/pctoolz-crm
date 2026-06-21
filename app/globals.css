@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #0c0e0f;
+  color: #e9ebec;
+}
+
+::selection {
+  background-color: #e8a33d;
+  color: #0c0e0f;
+}
+
+* {
+  scrollbar-color: #3a4045 #15181a;
+}
+
+input,
+select,
+textarea {
+  background-color: #1d2124;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #e8a33d;
+  outline-offset: 2px;
+}
